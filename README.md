@@ -1,1 +1,1 @@
-"# AME: Third Practice" 
+# AME: Third Practice
